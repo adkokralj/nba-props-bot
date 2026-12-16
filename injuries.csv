@@ -1,115 +1,141 @@
 player,team,status,reason,game_date,report_time_et
-Paolo Banchero,ORL,Out,Injury/Illness - Right High Ankle Sprain,12/16/2026,2026-12-16 02:30
-Jonathan Isaac,ORL,Out,Injury/Illness - Left Knee Injury Management,12/16/2026,2026-12-16 02:30
-Izaiyah Nelson,ORL,Out,Injury/Illness - Left Ankle injury recovery,12/16/2026,2026-12-16 02:30
-Noah Penda,ORL,Out,Injury/Illness - Right Partially torn hamstring,12/16/2026,2026-12-16 02:30
-Franz Wagner,ORL,Out,Injury/Illness - Left Ankle Sprain,12/16/2026,2026-12-16 02:30
-Jimmy Butler III,GSW,Out,Injury/Illness - Right ACL Repair / Surgery,12/16/2026,2026-12-16 02:30
-Draymond Green,GSW,Questionable,Injury/Illness - Right Shoulder Impingement,12/16/2026,2026-12-16 02:30
-Moses Moody,GSW,Out,Injury/Illness - Left Patellar Tendon Repair / Surgery,12/16/2026,2026-12-16 02:30
-Kristaps Porzingis,GSW,Out,Not With Team,12/16/2026,2026-12-16 02:30
-Johnny Furphy,IND,Out,Return to Competition Reconditioning,12/16/2026,2026-12-16 02:30
-Tyrese Haliburton,IND,Questionable,Injury/Illness - Right Calf Tightness / Soreness,12/16/2026,2026-12-16 02:30
-Quenton Jackson,IND,Out,Injury/Illness - Left 5th Metatarsal Fracture (Jones Fracture),12/16/2026,2026-12-16 02:30
-Ben Sheppard,IND,Out,Injury/Illness - Left Meniscus Surgery,12/16/2026,2026-12-16 02:30
-Bradley Beal,LAC,Out,Injury/Illness - Right Knee Injury Management,12/16/2026,2026-12-16 02:30
-Cam Christie,LAC,Out,G League - Two-Way,12/16/2026,2026-12-16 02:30
-Nick Martinelli,LAC,Out,G League - Two-Way,12/16/2026,2026-12-16 02:30
-Jordan Miller,LAC,Out,Injury/Illness - Left Rotator Cuff Surgery,12/16/2026,2026-12-16 02:30
-Yanic Konan Niederhauser,LAC,Out,Injury/Illness - Right Toe Injury Management,12/16/2026,2026-12-16 02:30
-Michael Ajayi,CHA,Out,G League - Two-Way,12/16/2026,2026-12-16 02:30
-Kylan Boswell,CHA,Out,G League - Two-Way,12/16/2026,2026-12-16 02:30
-PJ Hall,CHA,Out,G League - Two-Way,12/16/2026,2026-12-16 02:30
-Kon Knueppel,CHA,Out,Injury/Illness - Left Hamstring Strain,12/16/2026,2026-12-16 02:30
-Liam McNeeley,CHA,Out,G League - On Assignment,12/16/2026,2026-12-16 02:30
-Hannes Steinbach,CHA,Out,G League - On Assignment,12/16/2026,2026-12-16 02:30
-Collin Gillespie,PHX,Out,Injury/Illness - Right Ankle Sprain,12/16/2026,2026-12-16 02:30
-Luke Kennard,PHX,Doubtful,Injury/Illness - Cervical Thoracic Sprain,12/16/2026,2026-12-16 02:30
-Koa Peat,PHX,Out,Injury/Illness - Left Ankle Boney Edema,12/16/2026,2026-12-16 02:30
-Mark Williams,PHX,Out,Injury/Illness - Left Shoulder Surgery,12/16/2026,2026-12-16 02:30
-Cade Cunningham,DET,Out,Injury/Illness - Right Knee Tendinopathy,12/16/2026,2026-12-16 02:30
-Jalen Duren,DET,Questionable,"Injury/Illness - Right Hamstring Strain, Left Ankle Sprain",12/16/2026,2026-12-16 02:30
-Javonte Green,DET,Out,Injury/Illness - Left Adductor Strain,12/16/2026,2026-12-16 02:30
-Ugonna Onyenso,DET,Out,G League - Two-Way,12/16/2026,2026-12-16 02:30
-Taurean Prince,DET,Out,Injury/Illness - Right Knee Arthroscopy,12/16/2026,2026-12-16 02:30
-Paul Reed,DET,Out,Injury/Illness - Right Ankle Sprain,12/16/2026,2026-12-16 02:30
-Justin Champagnie,WAS,Out,Injury/Illness - Right Foot Surgery,12/16/2026,2026-12-16 02:30
-Alex Sarr,WAS,Questionable,Injury/Illness - Left Foot Inflammation / Soreness,12/16/2026,2026-12-16 02:30
-Tristan Vukcevic,WAS,Out,Injury/Illness - Left Hip Impingement,12/16/2026,2026-12-16 02:30
-Jamir Watkins,WAS,Out,Injury/Illness - Left ACL Repair / Surgery,12/16/2026,2026-12-16 02:30
-Dillon Mitchell,BOS,Out,G League - Two-Way,12/16/2026,2026-12-16 02:30
-Payton Pritchard,BOS,Probable,Personal Reasons,12/16/2026,2026-12-16 02:30
-Derrick White,BOS,Doubtful,Rest,12/16/2026,2026-12-16 02:30
-Amari Williams,BOS,Out,G League - Two-Way,12/16/2026,2026-12-16 02:30
-Tarik Biberovic,DAL,Out,Injury/Illness - Right Heel Bursitis,12/16/2026,2026-12-16 02:30
-Sergio de Larrea,DAL,Doubtful,Injury/Illness - Right Knee Sprain,12/16/2026,2026-12-16 02:30
-Jett Howard,DAL,Questionable,Injury/Illness - Right Knee Sprain,12/16/2026,2026-12-16 02:30
-Kyrie Irving,DAL,Questionable,Injury/Illness - Left Thumb Splint,12/16/2026,2026-12-16 02:30
-Dereck Lively II,DAL,Out,Injury/Illness - Right Foot Surgery,12/16/2026,2026-12-16 02:30
-Caleb Martin,DAL,Available,Injury/Illness - Right Thumb Splint,12/16/2026,2026-12-16 02:30
-P.J. Washington,DAL,Doubtful,Injury/Illness - Left Fourth Finger Sprain,12/16/2026,2026-12-16 02:30
-Joshua Jefferson,BKN,Out,G League - On Assignment,12/16/2026,2026-12-16 02:30
-Drake Powell,BKN,Out,G League - On Assignment,12/16/2026,2026-12-16 02:30
-Ben Saraf,BKN,Out,G League - On Assignment,12/16/2026,2026-12-16 02:30
-Day'Ron Sharpe,BKN,Probable,Injury/Illness - Left Knee Soreness,12/16/2026,2026-12-16 02:30
-Nolan Traore,BKN,Out,Injury/Illness - Right Hamstring Strain,12/16/2026,2026-12-16 02:30
-Moritz Wagner,BKN,Out,Injury/Illness - Left Knee Injury Management,12/16/2026,2026-12-16 02:30
-Jaden Bradley,TOR,Out,G League - On Assignment,12/16/2026,2026-12-16 02:30
-Trayce Jackson-Davis,TOR,Out,Injury/Illness - Left Ankle Sprain,12/16/2026,2026-12-16 02:30
-Kawhi Leonard,TOR,Out,Injury/Illness - Left Knee Injury Management,12/16/2026,2026-12-16 02:30
-Kevin McCullar Jr.,TOR,Out,G League - Two-Way,12/16/2026,2026-12-16 02:30
-Collin Murray-Boyles,TOR,Questionable,Injury/Illness - Left Shin / Tibia Contusion,12/16/2026,2026-12-16 02:30
-Malachi Smith,TOR,Out,G League - Two-Way,12/16/2026,2026-12-16 02:30
-Nikola Jovic,MIA,Questionable,Injury/Illness - Left Elbow Inflammation / Soreness,12/16/2026,2026-12-16 02:30
-Pelle Larsson,MIA,Available,Injury/Illness - Left Ankle Sprain,12/16/2026,2026-12-16 02:30
-Cameron Boozer,MEM,Out,Injury/Illness - Right Medial Ankle Sprain,12/16/2026,2026-12-16 02:30
-GG Jackson,MEM,Out,Injury/Illness - Left 5th Metatarsal Fracture,12/16/2026,2026-12-16 02:30
-Ty Jerome,MEM,Out,Injury/Illness - Right Hamstring Strain,12/16/2026,2026-12-16 02:30
-Karim Lopez,MEM,Out,Injury/Illness - Right Hamstring Strain,12/16/2026,2026-12-16 02:30
-Richie Saunders,MEM,Out,Injury/Illness - Right Knee Surgery,12/16/2026,2026-12-16 02:30
-Jordan Clarkson,NYK,Out,Injury/Illness - Right Plantar Fasciitis,12/16/2026,2026-12-16 02:30
-Mohamed Diawara,NYK,Out,Injury/Illness - Left Calf Strain,12/16/2026,2026-12-16 02:30
-Miles McBride,NYK,Out,Injury/Illness - Left Athletic Pubalgia,12/16/2026,2026-12-16 02:30
-Malik Dia,NOP,Out,G League - Two-Way,12/16/2026,2026-12-16 02:30
-AJ Johnson,NOP,Out,G League - On Assignment,12/16/2026,2026-12-16 02:30
-Bennedict Mathurin,NOP,Out,Injury/Illness - Left Plantar Fasciitis,12/16/2026,2026-12-16 02:30
-Karlo Matkovic,NOP,Out,Injury/Illness - Left Achilles Tendinitis,12/16/2026,2026-12-16 02:30
-Jaron Pierre Jr.,NOP,Out,G League - Two-Way,12/16/2026,2026-12-16 02:30
-Julian Reese,NOP,Out,G League - Two-Way,12/16/2026,2026-12-16 02:30
-Jonathan Mogbo,SAC,Out,G League - Two-Way,12/16/2026,2026-12-16 02:30
-Keegan Murray,SAC,Questionable,Injury/Illness - Left Ankle Injury Management,12/16/2026,2026-12-16 02:30
-Sean Pedulla,SAC,Out,G League - Two-Way,12/16/2026,2026-12-16 02:30
-Ben Simmons,SAC,Out,Injury/Illness - Right Achilles Tendon Repair / Surgery,12/16/2026,2026-12-16 02:30
-Isaiah Hartenstein,OKC,Questionable,Injury/Illness - Low Back Spasms,12/16/2026,2026-12-16 02:30
-Chet Holmgren,OKC,Out,Injury/Illness - Right Knee/ Injury Recovery,12/16/2026,2026-12-16 02:30
-Thomas Sorber,OKC,Out,Injury/Illness - Right Knee Surgery,12/16/2026,2026-12-16 02:30
-Cason Wallace,OKC,Out,Injury/Illness - Left Shoulder Surgery,12/16/2026,2026-12-16 02:30
-Jalen Williams,OKC,Out,Injury/Illness - Left Ankle Surgery,12/16/2026,2026-12-16 02:30
-Jonas Aidoo,UTA,Out,G League - Two-Way,12/16/2026,2026-12-16 02:30
-Kobe Bufkin,UTA,Out,G League - Two-Way,12/16/2026,2026-12-16 02:30
-Josh Green,UTA,Out,Injury/Illness - Right Ankle Sprain,12/16/2026,2026-12-16 02:30
-Harrison Ingram,UTA,Out,G League - Two-Way,12/16/2026,2026-12-16 02:30
-Darryn Peterson,UTA,Out,Injury/Illness - Right Adductor Strain,12/16/2026,2026-12-16 02:30
-Tobe Awaka,CHI,Out,G League - Two-Way,12/16/2026,2026-12-16 02:30
-Leonard Miller,CHI,Questionable,Injury/Illness - Illness,12/16/2026,2026-12-16 02:30
-Jaylin Sellers,CHI,Out,G League - Two-Way,12/16/2026,2026-12-16 02:30
-Caleb Wilson,CHI,Out,Injury/Illness - Right Metacarpal Fracture,12/16/2026,2026-12-16 02:30
-Nate Ament,MIL,Questionable,Injury/Illness - Lumbar Spine Spasm,12/16/2026,2026-12-16 02:30
-Kasparas Jakucionis,MIL,Out,G League - On Assignment,12/16/2026,2026-12-16 02:30
-Jaime Jaquez Jr.,MIL,Out,Injury/Illness - Left Ankle Inflammation,12/16/2026,2026-12-16 02:30
-Kam Jones,MIL,Out,G League - Two-Way,12/16/2026,2026-12-16 02:30
-Kyle Kuzma,MIL,Probable,Injury/Illness - Right Adductor Injury Management,12/16/2026,2026-12-16 02:30
-Bogoljub Markovic,MIL,Out,G League - On Assignment,12/16/2026,2026-12-16 02:30
-Myles Turner,MIL,Out,Injury/Illness - Right MCL Sprain,12/16/2026,2026-12-16 02:30
-Quadir Copeland,HOU,Out,G League - Two-Way,12/16/2026,2026-12-16 02:30
-Julian Phillips,HOU,Out,G League - Two-Way,12/16/2026,2026-12-16 02:30
-Alperen Sengun,HOU,Questionable,Injury/Illness - Illness,12/16/2026,2026-12-16 02:30
-Luka Doncic,LAL,Questionable,Injury/Illness - Right Calf Contusion,12/16/2026,2026-12-16 02:30
-Quentin Grimes,LAL,Available,Injury/Illness - Right Finger Splint,12/16/2026,2026-12-16 02:30
-Bronny James,LAL,Out,Injury/Illness - Illness,12/16/2026,2026-12-16 02:30
-Joan Beringer,MIN,Questionable,Injury/Illness - Left Knee Sprain,12/16/2026,2026-12-16 02:30
-Jaylen Clark,MIN,Questionable,Injury/Illness - Right Hamstring Strain,12/16/2026,2026-12-16 02:30
-Donte DiVincenzo,MIN,Out,Injury/Illness - Right Achilles Tendon Repair / Surgery,12/16/2026,2026-12-16 02:30
-Anthony Edwards,MIN,Out,Injury/Illness - Right Knee Arthroscopy,12/16/2026,2026-12-16 02:30
-Terrence Shannon Jr,MIN,Questionable,Injury/Illness - Left Wrist Contusion,12/16/2026,2026-12-16 02:30
-Rocco Zikarsky,MIN,Out,G League - Two-Way,12/16/2026,2026-12-16 02:30
+Zack Austin,CLE,Out,G League - Two-Way,12/16/2026,2026-12-16 17:45
+Khalifa Diop,CLE,Out,G League - On Assignment,12/16/2026,2026-12-16 17:45
+Nae'Qwan Tomlin,CLE,Out,Injury/Illness - Low Back Stress Reaction,12/16/2026,2026-12-16 17:45
+Ernest Udeh Jr.,CLE,Out,G League - Two-Way,12/16/2026,2026-12-16 17:45
+Paolo Banchero,ORL,Out,Injury/Illness - Right High Ankle Sprain,12/16/2026,2026-12-16 17:45
+Jonathan Isaac,ORL,Out,Injury/Illness - Left Knee Injury Management,12/16/2026,2026-12-16 17:45
+Izaiyah Nelson,ORL,Out,Injury/Illness - Left Ankle injury recovery,12/16/2026,2026-12-16 17:45
+Noah Penda,ORL,Out,Injury/Illness - Right Partially torn hamstring,12/16/2026,2026-12-16 17:45
+Franz Wagner,ORL,Out,Injury/Illness - Left Ankle Sprain,12/16/2026,2026-12-16 17:45
+Jimmy Butler III,GSW,Out,Injury/Illness - Right ACL Repair / Surgery,12/16/2026,2026-12-16 17:45
+Stephen Curry,GSW,Out,Injury/Illness - Right Elbow Inflammation / Soreness,12/16/2026,2026-12-16 17:45
+Draymond Green,GSW,Questionable,Injury/Illness - Right Shoulder Impingement,12/16/2026,2026-12-16 17:45
+Moses Moody,GSW,Out,Injury/Illness - Left Patellar Tendon Repair / Surgery,12/16/2026,2026-12-16 17:45
+Kristaps Porzingis,GSW,Out,Not With Team,12/16/2026,2026-12-16 17:45
+Johnny Furphy,IND,Out,Return to Competition Reconditioning,12/16/2026,2026-12-16 17:45
+Tyrese Haliburton,IND,Questionable,Injury/Illness - Right Calf Tightness / Soreness,12/16/2026,2026-12-16 17:45
+Quenton Jackson,IND,Out,Injury/Illness - Left 5th Metatarsal Fracture (Jones Fracture),12/16/2026,2026-12-16 17:45
+Ben Sheppard,IND,Out,Injury/Illness - Left Meniscus Surgery,12/16/2026,2026-12-16 17:45
+Bradley Beal,LAC,Out,Injury/Illness - Right Knee Injury Management,12/16/2026,2026-12-16 17:45
+Cam Christie,LAC,Questionable,G League - Two-Way,12/16/2026,2026-12-16 17:45
+Nick Martinelli,LAC,Questionable,G League - Two-Way,12/16/2026,2026-12-16 17:45
+Jordan Miller,LAC,Out,Injury/Illness - Left Rotator Cuff Surgery,12/16/2026,2026-12-16 17:45
+Yanic Konan Niederhauser,LAC,Out,Injury/Illness - Right Toe Injury Management,12/16/2026,2026-12-16 17:45
+Michael Ajayi,CHA,Out,G League - Two-Way,12/16/2026,2026-12-16 17:45
+Kylan Boswell,CHA,Out,G League - Two-Way,12/16/2026,2026-12-16 17:45
+PJ Hall,CHA,Out,G League - Two-Way,12/16/2026,2026-12-16 17:45
+Kon Knueppel,CHA,Out,Injury/Illness - Left Hamstring Strain,12/16/2026,2026-12-16 17:45
+Liam McNeeley,CHA,Out,G League - On Assignment,12/16/2026,2026-12-16 17:45
+Hannes Steinbach,CHA,Out,G League - On Assignment,12/16/2026,2026-12-16 17:45
+Collin Gillespie,PHX,Out,Injury/Illness - Right Ankle Sprain,12/16/2026,2026-12-16 17:45
+Luke Kennard,PHX,Doubtful,Injury/Illness - Cervical Thoracic Sprain,12/16/2026,2026-12-16 17:45
+Koa Peat,PHX,Out,Injury/Illness - Left Ankle Boney Edema,12/16/2026,2026-12-16 17:45
+Mark Williams,PHX,Out,Injury/Illness - Left Shoulder Surgery,12/16/2026,2026-12-16 17:45
+Cade Cunningham,DET,Out,Injury/Illness - Right Knee Tendinopathy,12/16/2026,2026-12-16 17:45
+Jalen Duren,DET,Questionable,"Injury/Illness - Right Hamstring Strain, Left Ankle Sprain",12/16/2026,2026-12-16 17:45
+Javonte Green,DET,Out,Injury/Illness - Left Adductor Strain,12/16/2026,2026-12-16 17:45
+Isaiah Joe,DET,Questionable,Injury/Illness - Illness,12/16/2026,2026-12-16 17:45
+Ugonna Onyenso,DET,Out,G League - Two-Way,12/16/2026,2026-12-16 17:45
+Taurean Prince,DET,Out,Injury/Illness - Right Knee Arthroscopy,12/16/2026,2026-12-16 17:45
+Paul Reed,DET,Out,Injury/Illness - Right Ankle Sprain,12/16/2026,2026-12-16 17:45
+Justin Champagnie,WAS,Out,Injury/Illness - Right Foot Surgery,12/16/2026,2026-12-16 17:45
+Alex Sarr,WAS,Available,Injury/Illness - Left Foot Inflammation / Soreness,12/16/2026,2026-12-16 17:45
+Tristan Vukcevic,WAS,Out,Injury/Illness - Left Hip Impingement,12/16/2026,2026-12-16 17:45
+Jamir Watkins,WAS,Out,Injury/Illness - Left ACL Repair / Surgery,12/16/2026,2026-12-16 17:45
+Dillon Mitchell,BOS,Out,G League - Two-Way,12/16/2026,2026-12-16 17:45
+Payton Pritchard,BOS,Available,Personal Reasons,12/16/2026,2026-12-16 17:45
+Derrick White,BOS,Out,Rest,12/16/2026,2026-12-16 17:45
+Amari Williams,BOS,Out,G League - Two-Way,12/16/2026,2026-12-16 17:45
+Tarik Biberovic,DAL,Out,Injury/Illness - Right Heel Bursitis,12/16/2026,2026-12-16 17:45
+Sergio de Larrea,DAL,Out,Injury/Illness - Right Knee Sprain,12/16/2026,2026-12-16 17:45
+Jett Howard,DAL,Out,Injury/Illness - Right Knee Sprain,12/16/2026,2026-12-16 17:45
+Kyrie Irving,DAL,Available,Injury/Illness - Left Thumb Splint,12/16/2026,2026-12-16 17:45
+Tobi Lawal,DAL,Out,Injury/Illness - Left Ankle Sprain,12/16/2026,2026-12-16 17:45
+Dereck Lively II,DAL,Out,Injury/Illness - Right Foot Surgery,12/16/2026,2026-12-16 17:45
+Caleb Martin,DAL,Available,Injury/Illness - Right Thumb Splint,12/16/2026,2026-12-16 17:45
+P.J. Washington,DAL,Out,Injury/Illness - Left Fourth Finger Sprain,12/16/2026,2026-12-16 17:45
+Joshua Jefferson,BKN,Out,G League - On Assignment,12/16/2026,2026-12-16 17:45
+Drake Powell,BKN,Out,G League - On Assignment,12/16/2026,2026-12-16 17:45
+Ben Saraf,BKN,Out,G League - On Assignment,12/16/2026,2026-12-16 17:45
+Day'Ron Sharpe,BKN,Available,Injury/Illness - Left Knee Soreness,12/16/2026,2026-12-16 17:45
+Nolan Traore,BKN,Out,Injury/Illness - Right Hamstring Strain,12/16/2026,2026-12-16 17:45
+Moritz Wagner,BKN,Out,Injury/Illness - Left Knee Injury Management,12/16/2026,2026-12-16 17:45
+De'Aaron Fox,SAS,Out,Injury/Illness - Right Hamstring Strain,12/16/2026,2026-12-16 17:45
+Dylan Harper,SAS,Questionable,Injury/Illness - Right Ankle Sprain,12/16/2026,2026-12-16 17:45
+Tobias Harris,SAS,Out,Injury/Illness - Left Calf Injury Management,12/16/2026,2026-12-16 17:45
+Keldon Johnson,SAS,Out,Injury/Illness - Right Hamstring Strain,12/16/2026,2026-12-16 17:45
+Luke Kornet,SAS,Out,Personal Reasons,12/16/2026,2026-12-16 17:45
+Jayden Quaintance,SAS,Out,Injury/Illness - Right Knee Surgery,12/16/2026,2026-12-16 17:45
+Victor Wembanyama,SAS,Questionable,Injury/Illness - Right Glute Contusion,12/16/2026,2026-12-16 17:45
+Jamison Battle,TOR,Questionable,Injury/Illness - Low Back Tightness,12/16/2026,2026-12-16 17:45
+Jaden Bradley,TOR,Out,G League - On Assignment,12/16/2026,2026-12-16 17:45
+Trayce Jackson-Davis,TOR,Out,Injury/Illness - Left Ankle Sprain,12/16/2026,2026-12-16 17:45
+Kawhi Leonard,TOR,Out,Injury/Illness - Left Knee Injury Management,12/16/2026,2026-12-16 17:45
+Kevin McCullar Jr.,TOR,Out,G League - Two-Way,12/16/2026,2026-12-16 17:45
+Collin Murray-Boyles,TOR,Questionable,Injury/Illness - Left Shin / Tibia Contusion,12/16/2026,2026-12-16 17:45
+Malachi Smith,TOR,Questionable,G League - Two-Way,12/16/2026,2026-12-16 17:45
+Nikola Jovic,MIA,Available,Injury/Illness - Left Elbow Inflammation / Soreness,12/16/2026,2026-12-16 17:45
+Pelle Larsson,MIA,Available,Injury/Illness - Left Ankle Sprain,12/16/2026,2026-12-16 17:45
+Cameron Boozer,MEM,Out,Injury/Illness - Right Medial Ankle Sprain,12/16/2026,2026-12-16 17:45
+GG Jackson,MEM,Out,Injury/Illness - Left 5th Metatarsal Fracture,12/16/2026,2026-12-16 17:45
+Ty Jerome,MEM,Out,Injury/Illness - Right Hamstring Strain,12/16/2026,2026-12-16 17:45
+Karim Lopez,MEM,Out,Injury/Illness - Right Hamstring Strain,12/16/2026,2026-12-16 17:45
+Quinten Post,MEM,Questionable,Injury/Illness - Left Ankle Sprain,12/16/2026,2026-12-16 17:45
+Richie Saunders,MEM,Out,Injury/Illness - Right Knee Surgery,12/16/2026,2026-12-16 17:45
+Jordan Clarkson,NYK,Out,Injury/Illness - Right Plantar Fasciitis,12/16/2026,2026-12-16 17:45
+Mohamed Diawara,NYK,Out,Injury/Illness - Left Calf Strain,12/16/2026,2026-12-16 17:45
+Miles McBride,NYK,Out,Injury/Illness - Left Athletic Pubalgia,12/16/2026,2026-12-16 17:45
+Malik Dia,NOP,Out,G League - Two-Way,12/16/2026,2026-12-16 17:45
+AJ Johnson,NOP,Out,G League - On Assignment,12/16/2026,2026-12-16 17:45
+Bennedict Mathurin,NOP,Out,Injury/Illness - Left Plantar Fasciitis,12/16/2026,2026-12-16 17:45
+Karlo Matkovic,NOP,Out,Injury/Illness - Left Achilles Tendinitis,12/16/2026,2026-12-16 17:45
+Jaron Pierre Jr.,NOP,Out,G League - Two-Way,12/16/2026,2026-12-16 17:45
+Julian Reese,NOP,Out,G League - Two-Way,12/16/2026,2026-12-16 17:45
+Jonathan Mogbo,SAC,Out,G League - Two-Way,12/16/2026,2026-12-16 17:45
+Keegan Murray,SAC,Available,-,12/16/2026,2026-12-16 17:45
+Sean Pedulla,SAC,Out,G League - Two-Way,12/16/2026,2026-12-16 17:45
+Ben Simmons,SAC,Out,Injury/Illness - Right Achilles Tendon Repair / Surgery,12/16/2026,2026-12-16 17:45
+Isaiah Hartenstein,OKC,Questionable,Injury/Illness - Low Back Spasms,12/16/2026,2026-12-16 17:45
+Chet Holmgren,OKC,Out,Injury/Illness - Right Knee/ Injury Recovery,12/16/2026,2026-12-16 17:45
+Thomas Sorber,OKC,Out,Injury/Illness - Right Knee Surgery,12/16/2026,2026-12-16 17:45
+Cason Wallace,OKC,Out,Injury/Illness - Left Shoulder Surgery,12/16/2026,2026-12-16 17:45
+Jalen Williams,OKC,Out,Injury/Illness - Left Ankle Surgery,12/16/2026,2026-12-16 17:45
+Jonas Aidoo,UTA,Out,G League - Two-Way,12/16/2026,2026-12-16 17:45
+Kobe Bufkin,UTA,Out,G League - Two-Way,12/16/2026,2026-12-16 17:45
+Josh Green,UTA,Out,Injury/Illness - Right Ankle Sprain,12/16/2026,2026-12-16 17:45
+Harrison Ingram,UTA,Out,G League - Two-Way,12/16/2026,2026-12-16 17:45
+Darryn Peterson,UTA,Out,Injury/Illness - Right Adductor Strain,12/16/2026,2026-12-16 17:45
+Tobe Awaka,CHI,Out,G League - Two-Way,12/16/2026,2026-12-16 17:45
+Leonard Miller,CHI,Available,-,12/16/2026,2026-12-16 17:45
+Jaylin Sellers,CHI,Out,G League - Two-Way,12/16/2026,2026-12-16 17:45
+Caleb Wilson,CHI,Out,Injury/Illness - Right Metacarpal Fracture,12/16/2026,2026-12-16 17:45
+Nate Ament,MIL,Out,Injury/Illness - Lumbar Spine Spasm,12/16/2026,2026-12-16 17:45
+Kasparas Jakucionis,MIL,Out,G League - On Assignment,12/16/2026,2026-12-16 17:45
+Jaime Jaquez Jr.,MIL,Out,Injury/Illness - Left Ankle Inflammation,12/16/2026,2026-12-16 17:45
+Kam Jones,MIL,Out,G League - Two-Way,12/16/2026,2026-12-16 17:45
+Kyle Kuzma,MIL,Questionable,Injury/Illness - Right Adductor Injury Management,12/16/2026,2026-12-16 17:45
+Bogoljub Markovic,MIL,Out,G League - On Assignment,12/16/2026,2026-12-16 17:45
+Myles Turner,MIL,Out,Injury/Illness - Right MCL Sprain,12/16/2026,2026-12-16 17:45
+Quadir Copeland,HOU,Out,G League - Two-Way,12/16/2026,2026-12-16 17:45
+Julian Phillips,HOU,Out,G League - Two-Way,12/16/2026,2026-12-16 17:45
+Alperen Sengun,HOU,Questionable,Injury/Illness - Illness,12/16/2026,2026-12-16 17:45
+Luka Doncic,LAL,Questionable,Injury/Illness - Right Calf Contusion,12/16/2026,2026-12-16 17:45
+Quentin Grimes,LAL,Available,Injury/Illness - Right Finger Splint,12/16/2026,2026-12-16 17:45
+Bronny James,LAL,Out,Injury/Illness - Illness,12/16/2026,2026-12-16 17:45
+Joan Beringer,MIN,Out,Injury/Illness - Left Knee Sprain,12/16/2026,2026-12-16 17:45
+Jaylen Clark,MIN,Questionable,Injury/Illness - Right Hamstring Strain,12/16/2026,2026-12-16 17:45
+Donte DiVincenzo,MIN,Out,Injury/Illness - Right Achilles Tendon Repair / Surgery,12/16/2026,2026-12-16 17:45
+Anthony Edwards,MIN,Out,Injury/Illness - Right Knee Arthroscopy,12/16/2026,2026-12-16 17:45
+Bones Hyland,MIN,Questionable,Injury/Illness - Right Shin / Tibia Contusion,12/16/2026,2026-12-16 17:45
+Terrence Shannon Jr,MIN,Out,Injury/Illness - Left Wrist Contusion,12/16/2026,2026-12-16 17:45
+Rocco Zikarsky,MIN,Available,G League - Two-Way,12/16/2026,2026-12-16 17:45
+Jaylen Brown,PHI,Questionable,Injury/Illness - Left Hamstring Injury Management,12/17/2026,2026-12-16 17:45
+Ariel Hukporti,PHI,Out,Injury/Illness - Right Achilles Tendon Rupture / Tear,12/17/2026,2026-12-16 17:45
+Labaron Philon Jr.,PHI,Questionable,Injury/Illness - Illness,12/17/2026,2026-12-16 17:45
+Dean Wade,PHI,Questionable,Injury/Illness - Left Hamstring Injury Management,12/17/2026,2026-12-16 17:45
+Jrue Holiday,POR,Doubtful,Injury/Illness - Left Shoulder Strain,12/17/2026,2026-12-16 17:45
+Vit Krejci,POR,Out,Injury/Illness - Left Ankle Fracture,12/17/2026,2026-12-16 17:45
+Damian Lillard,POR,Out,Injury/Illness - Right Calf Injury Management,12/17/2026,2026-12-16 17:45
+Shaedon Sharpe,POR,Out,Injury/Illness - Right Meniscus Surgery,12/17/2026,2026-12-16 17:45
+Hansen Yang,POR,Out,Injury/Illness - Left Ankle Sprain,12/17/2026,2026-12-16 17:45
